@@ -46,4 +46,4 @@ Cubre una zona extensa con gas Nox.
 
 
 # Otras Leyendas:
-* Revenant
+* [Revenant](Revenant)
