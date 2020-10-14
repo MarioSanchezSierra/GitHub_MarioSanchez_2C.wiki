@@ -1,4 +1,4 @@
-# [Caustic](https://youtu.be/euWTbVdRGv0)
+# [Bloodhound](https://youtu.be/euWTbVdRGv0)
 ## Rastreadora tecnológica
 
 Bloodhound es conocida en las Tierras Salvajes por ser una de las mejores cazadoras de La Frontera. Bloodhound era hija de dos ingenieros destinados a la central industrial Un nuevo amanecer de Talos. Su tío Artur la adoptó después de que un accidente destruyese las instalaciones y acabase con sus padres. Artur le enseñó las Viejas costumbres, un sistema de creencias que se centra en la gloria de la naturaleza y rechaza la tecnología moderna. Sin embargo, a Bloodhound siempre le atrajeron las maravillas tecnológicas y acabó por utilizar una combinación de métodos antiguos y nuevos para acabar con un goliat que acechaba a los aldeanos. Esto cambió para siempre su camino.
