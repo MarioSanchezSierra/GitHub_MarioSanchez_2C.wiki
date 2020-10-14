@@ -1,4 +1,4 @@
-# Revenant
+# [Revenant](https://youtu.be/75szF5i41Bw)
 ## Pesadilla sintética
 
 Revenant era humano, el mejor sicario del Sindicato de mercenarios. Cuando se miraba en el espejo, lo único que veía era el reflejo de una cara humana. Pero el tiempo lo cambia todo, y cuando su programación empezó a fallar, fue consciente de en qué se había convertido a manos del Sindicato de mercenarios y Hammond Robotics: en un tormento andante de acero y vestigios de carne. Sus jefes lo resucitaron en forma de simulacro, le arrancaron de la muerte una y otra vez... y lo programaron para que olvidara.
@@ -38,4 +38,5 @@ Coloca un tótem que protege a quienes lo usan de eliminaciones.
 En ligar de que te eliminen o te derriben, regresarás al tótem.
 
 ![](https://d33wubrfki0l68.cloudfront.net/d182227db4a587499aacbf0f2051f6bd93422cdb/d60ba/img/legends/revenant/death-totem.png)
+
 
