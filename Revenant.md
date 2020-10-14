@@ -39,4 +39,5 @@ En ligar de que te eliminen o te derriben, regresarás al tótem.
 
 ![](https://d33wubrfki0l68.cloudfront.net/d182227db4a587499aacbf0f2051f6bd93422cdb/d60ba/img/legends/revenant/death-totem.png)
 
-
+# Otras Leyendas
+* [Home](Caustic)
