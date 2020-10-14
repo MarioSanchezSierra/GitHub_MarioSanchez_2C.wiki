@@ -44,3 +44,6 @@ Cubre una zona extensa con gas Nox.
 
 ![](https://d33wubrfki0l68.cloudfront.net/4ab7f5e69cb1de9fb81bf6d6524c2051ebe7a9ae/93219/img/legends/caustic/nox-grenade.png)
 
+
+# Otras Leyendas:
+* Revenant
