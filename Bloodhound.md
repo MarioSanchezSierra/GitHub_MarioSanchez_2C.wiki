@@ -5,7 +5,7 @@ Bloodhound es conocida en las Tierras Salvajes por ser una de las mejores cazado
 
 Sus habilidades incomparables como rastreadora son una auténtica bendición para su equipo, ya que le permiten revelar contrincantes ocultos y seguir los movimientos del enemigo. Bloodhound invoca a los antiguos dioses vikingos de la Tierra para la guíen. Cree que el destino es un camino ya marcado que conduce a todos a su muerte. Pero esto le da fuerza, porque hasta que llegue ese día, Bloodhound sabe que nada podrá detenerla.
 
-![](https://img.rankedboost.com/wp-content/plugins/apex-legends/apex-assets/characters/Bloodhound.pngs)
+![](https://img.rankedboost.com/wp-content/plugins/apex-legends/apex-assets/characters/Bloodhound.png)
 
 | Nombre Real        | Desconocido           |
 | ------------- |:-------------:|
