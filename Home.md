@@ -17,7 +17,8 @@ creaciones gaseosas en los Juegos Apex y observa sus efectos con gran interés.
 | ------------- |:-------------:|
 | Edad       | 48 |     
 | Planeta Natal      | Gaea       |
-| Habilidad pasiva | Trampa de gas Nox      |
+| Habilidad táctica | Trampa de gas Nox     |
+| Habilidad pasiva |  Visión Nox     |
 | Habilidad definitiva | Granada de gas Nox      |
 
 
