@@ -41,3 +41,4 @@ En ligar de que te eliminen o te derriben, regresarás al tótem.
 
 # Otras Leyendas
 * [Caustic](Home)
+* [Bloodhound](Bloodhound)
